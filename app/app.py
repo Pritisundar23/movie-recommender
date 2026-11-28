@@ -92,8 +92,7 @@ if os.path.exists(banner):
 st.markdown("""
 <div class="hero">
   <h1>🎬 CineMatch</h1>
-  <p>Pick movies you love and get personalized suggestions.
-     Powered by SVD matrix factorization trained on MovieLens.</p>
+  <p>Pick movies you love and get personalized suggestions.</p>
 </div>
 """, unsafe_allow_html=True)
 
@@ -132,4 +131,4 @@ if go:
                   </div>
                 </div>""", unsafe_allow_html=True)
 
-st.caption("Built by Saahil · SVD (20 factors) · Precision@10 = 0.090, NDCG@10 = 0.116 on a held-out test set")
+st.caption("Thanks to visit CineMatch!")
